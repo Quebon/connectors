@@ -1,0 +1,996 @@
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /Users/bonghancho/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /Users/bonghancho/QBIT/connectors/package-lock.json
+
+   ▲ Next.js 16.0.3 (Turbopack)
+   - Local:         http://127.0.0.1:3010
+   - Network:       http://127.0.0.1:3010
+   - Environments: .env
+
+ ✓ Starting...
+Creating turbopack project { dir: '/Users/bonghancho/QBIT/connectors', testMode: true }
+ ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+ ✓ Ready in 1331ms
+ HEAD / 200 in 2.4s (compile: 2.0s, proxy.ts: 94ms, render: 254ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 192ms (compile: 8ms, proxy.ts: 22ms, render: 161ms)
+ GET / 200 in 52ms (compile: 4ms, proxy.ts: 5ms, render: 43ms)
+ GET / 200 in 71ms (compile: 2ms, proxy.ts: 3ms, render: 66ms)
+ GET /login 200 in 608ms (compile: 496ms, proxy.ts: 3ms, render: 109ms)
+ GET /login 200 in 83ms (compile: 5ms, proxy.ts: 16ms, render: 61ms)
+ GET /login 200 in 54ms (compile: 5ms, proxy.ts: 9ms, render: 40ms)
+ GET /login 200 in 85ms (compile: 14ms, proxy.ts: 27ms, render: 44ms)
+ GET /api/auth/providers 200 in 1308ms (compile: 1295ms, render: 14ms)
+ GET /api/auth/csrf 200 in 7ms (compile: 3ms, render: 5ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 33ms (compile: 1046µs, render: 32ms)
+ GET /api/auth/providers 200 in 11ms (compile: 5ms, render: 6ms)
+ GET /api/auth/csrf 200 in 6ms (compile: 1235µs, render: 5ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 11ms (compile: 887µs, render: 10ms)
+ GET /api/auth/providers 200 in 10ms (compile: 5ms, render: 5ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 990µs, render: 2ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 10ms (compile: 1026µs, render: 9ms)
+ GET /api/auth/providers 200 in 8ms (compile: 4ms, render: 4ms)
+ GET /api/auth/csrf 200 in 5ms (compile: 1298µs, render: 3ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 7ms (compile: 761µs, render: 7ms)
+ GET /api/auth/providers 200 in 7ms (compile: 3ms, render: 3ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 1164µs, render: 2ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 6ms (compile: 768µs, render: 6ms)
+ GET /api/auth/providers 200 in 13ms (compile: 6ms, render: 7ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 1359µs, render: 1791µs)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 112ms (compile: 1156µs, render: 111ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 94ms (compile: 11ms, proxy.ts: 44ms, render: 40ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 46ms (compile: 3ms, proxy.ts: 15ms, render: 29ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+ GET /dashboard 200 in 608ms (compile: 475ms, proxy.ts: 25ms, render: 108ms)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 84ms (compile: 4ms, proxy.ts: 11ms, render: 69ms)
+ GET /api/auth/csrf 200 in 8ms (compile: 5ms, render: 4ms)
+ POST /api/auth/signout 200 in 9ms (compile: 1369µs, render: 8ms)
+ GET /login 200 in 43ms (compile: 4ms, proxy.ts: 9ms, render: 30ms)
+ GET /api/auth/providers 200 in 7ms (compile: 4ms, render: 3ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 1140µs, render: 2ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 8ms (compile: 720µs, render: 8ms)
+ GET /api/auth/providers 200 in 8ms (compile: 5ms, render: 4ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 989µs, render: 1773µs)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 7ms (compile: 1159µs, render: 6ms)
+ GET /api/auth/providers 200 in 8ms (compile: 4ms, render: 4ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 1567µs, render: 3ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 8ms (compile: 955µs, render: 7ms)
+ GET /api/auth/providers 200 in 5ms (compile: 3ms, render: 3ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 1081µs, render: 1866µs)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 7ms (compile: 980µs, render: 6ms)
+ GET /api/auth/providers 200 in 7ms (compile: 3ms, render: 4ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 1302µs, render: 1806µs)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 94ms (compile: 1084µs, render: 93ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 36ms (compile: 3ms, proxy.ts: 8ms, render: 25ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 36ms (compile: 1442µs, proxy.ts: 11ms, render: 24ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+ GET /dashboard 200 in 145ms (compile: 5ms, proxy.ts: 11ms, render: 130ms)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 120ms (compile: 7ms, proxy.ts: 38ms, render: 75ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?))
+ GET /dashboard/network 200 in 282ms (compile: 225ms, proxy.ts: 8ms, render: 49ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 308ms (compile: 207ms, proxy.ts: 7ms, render: 94ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?)
+ GET /dashboard/profile 200 in 255ms (compile: 209ms, proxy.ts: 8ms, render: 38ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 81ms (compile: 7ms, proxy.ts: 26ms, render: 48ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?))
+ GET /dashboard/network 200 in 89ms (compile: 8ms, proxy.ts: 20ms, render: 62ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 39ms (compile: 2ms, proxy.ts: 8ms, render: 29ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?))
+ GET /dashboard/network 200 in 33ms (compile: 3ms, proxy.ts: 6ms, render: 24ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 105ms (compile: 2ms, proxy.ts: 8ms, render: 94ms)
+ GET /api/auth/csrf 200 in 9ms (compile: 5ms, render: 4ms)
+ POST /api/auth/signout 200 in 6ms (compile: 1233µs, render: 5ms)
+ GET /login 200 in 48ms (compile: 2ms, proxy.ts: 3ms, render: 43ms)
+ GET /api/auth/providers 200 in 6ms (compile: 3ms, render: 3ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 803µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 88ms (compile: 1645µs, render: 86ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 46ms (compile: 3ms, proxy.ts: 7ms, render: 36ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 55ms (compile: 3ms, proxy.ts: 23ms, render: 29ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 112ms (compile: 3ms, proxy.ts: 10ms, render: 98ms)
+ GET /dashboard 200 in 87ms (compile: 12ms, proxy.ts: 17ms, render: 58ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 30ms (compile: 1571µs, proxy.ts: 6ms, render: 23ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?,?))
+ GET /dashboard/network 200 in 37ms (compile: 2ms, proxy.ts: 9ms, render: 26ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 33ms (compile: 3ms, proxy.ts: 9ms, render: 22ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?,?))
+ GET /dashboard/network 200 in 36ms (compile: 2ms, proxy.ts: 8ms, render: 26ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?,?))
+ GET /dashboard/network 200 in 33ms (compile: 1366µs, proxy.ts: 8ms, render: 23ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 30ms (compile: 2ms, proxy.ts: 5ms, render: 22ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?,?))
+ GET /dashboard/network 200 in 42ms (compile: 2ms, proxy.ts: 10ms, render: 31ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 34ms (compile: 1546µs, proxy.ts: 7ms, render: 25ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 41ms (compile: 2ms, proxy.ts: 9ms, render: 30ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /dashboard/profile 200 in 44ms (compile: 4ms, proxy.ts: 11ms, render: 28ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 26ms (compile: 1906µs, proxy.ts: 6ms, render: 18ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?,?))
+ GET /dashboard/network 200 in 42ms (compile: 3ms, proxy.ts: 10ms, render: 30ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 32ms (compile: 1912µs, proxy.ts: 7ms, render: 23ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?,?))
+ GET /dashboard/network 200 in 32ms (compile: 1315µs, proxy.ts: 8ms, render: 23ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 28ms (compile: 2ms, proxy.ts: 8ms, render: 18ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 34ms (compile: 1959µs, proxy.ts: 9ms, render: 23ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?,?))
+ GET /dashboard/network 200 in 32ms (compile: 1691µs, proxy.ts: 7ms, render: 23ms)
+ ✓ Compiled in 109ms
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?,?))
+ GET /dashboard/network 200 in 135ms (compile: 6ms, proxy.ts: 44ms, render: 84ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 307 in 362ms (compile: 139ms, proxy.ts: 12ms, render: 211ms)
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+ GET /admin 200 in 707ms (compile: 355ms, proxy.ts: 8ms, render: 344ms)
+ GET /api/auth/csrf 200 in 23ms (compile: 8ms, render: 16ms)
+ POST /api/auth/signout 200 in 7ms (compile: 1212µs, render: 6ms)
+ GET /login 200 in 158ms (compile: 6ms, proxy.ts: 17ms, render: 135ms)
+ GET /api/auth/providers 200 in 12ms (compile: 6ms, render: 6ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 1887µs, render: 2ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 100ms (compile: 1161µs, render: 99ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 66ms (compile: 3ms, proxy.ts: 9ms, render: 53ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 53ms (compile: 4ms, proxy.ts: 13ms, render: 36ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /connector/apply 200 in 396ms (compile: 347ms, proxy.ts: 7ms, render: 41ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query BEGIN
+prisma:query SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query UPDATE `connectors`.`users` SET `name` = ?, `bankName` = ?, `accountNumber` = ?, `connectorStatus` = ?, `updatedAt` = ? WHERE (`connectors`.`users`.`id` IN (?) AND (`connectors`.`users`.`id` = ? AND 1=1))
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` = ? LIMIT ? OFFSET ?
+prisma:query COMMIT
+ POST /api/connector/join 200 in 224ms (compile: 164ms, render: 61ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 47ms (compile: 1984µs, proxy.ts: 9ms, render: 36ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 35ms (compile: 1594µs, proxy.ts: 11ms, render: 22ms)
+ GET /api/auth/csrf 200 in 7ms (compile: 3ms, render: 4ms)
+ POST /api/auth/signout 200 in 6ms (compile: 891µs, render: 5ms)
+ GET / 200 in 146ms (compile: 1556µs, proxy.ts: 3ms, render: 142ms)
+ GET /login 200 in 15ms (compile: 2ms, proxy.ts: 2ms, render: 11ms)
+ GET /api/auth/providers 200 in 22ms (compile: 8ms, render: 14ms)
+ GET /api/auth/csrf 200 in 2ms (compile: 986µs, render: 1492µs)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 74ms (compile: 967µs, render: 73ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 58ms (compile: 9ms, proxy.ts: 7ms, render: 42ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 35ms (compile: 1442µs, proxy.ts: 12ms, render: 21ms)
+ GET /api/auth/csrf 200 in 17ms (compile: 8ms, render: 9ms)
+ POST /api/auth/signout 200 in 8ms (compile: 1175µs, render: 7ms)
+ GET / 200 in 186ms (compile: 3ms, proxy.ts: 5ms, render: 178ms)
+ GET /login 200 in 18ms (compile: 3ms, proxy.ts: 4ms, render: 11ms)
+ GET /api/auth/providers 200 in 8ms (compile: 4ms, render: 4ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 1319µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 99ms (compile: 991µs, render: 98ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 38ms (compile: 3ms, proxy.ts: 8ms, render: 27ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 41ms (compile: 2ms, proxy.ts: 12ms, render: 27ms)
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /admin 200 in 81ms (compile: 6ms, proxy.ts: 7ms, render: 68ms)
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+ GET /admin 200 in 55ms (compile: 4ms, proxy.ts: 19ms, render: 32ms)
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /admin 200 in 26ms (compile: 1299µs, proxy.ts: 8ms, render: 16ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`updatedAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?,?,?,?,?,?,?,?,?,?,?)
+ GET /admin/users 200 in 350ms (compile: 274ms, proxy.ts: 7ms, render: 69ms)
+prisma:query SELECT `connectors`.`commission_rules`.`id`, `connectors`.`commission_rules`.`level`, `connectors`.`commission_rules`.`rate`, `connectors`.`commission_rules`.`createdAt`, `connectors`.`commission_rules`.`updatedAt` FROM `connectors`.`commission_rules` WHERE 1=1 ORDER BY `connectors`.`commission_rules`.`level` ASC
+ GET /admin/rules 200 in 205ms (compile: 174ms, proxy.ts: 9ms, render: 22ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`updatedAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?,?,?,?,?,?,?,?,?,?,?)
+ GET /admin/users 200 in 48ms (compile: 2ms, proxy.ts: 8ms, render: 38ms)
+ GET /api/auth/csrf 200 in 41ms (compile: 19ms, render: 21ms)
+ POST /api/auth/signout 200 in 16ms (compile: 1094µs, render: 15ms)
+ GET /login 200 in 141ms (compile: 13ms, proxy.ts: 27ms, render: 100ms)
+ GET /api/auth/providers 200 in 14ms (compile: 4ms, render: 10ms)
+ GET /api/auth/csrf 200 in 5ms (compile: 2ms, render: 3ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 128ms (compile: 2ms, render: 126ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 88ms (compile: 3ms, proxy.ts: 14ms, render: 71ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 82ms (compile: 6ms, proxy.ts: 9ms, render: 66ms)
+ GET /api/auth/csrf 200 in 5ms (compile: 3ms, render: 3ms)
+ POST /api/auth/signout 200 in 5ms (compile: 1246µs, render: 4ms)
+ GET / 200 in 76ms (compile: 3ms, proxy.ts: 1956µs, render: 71ms)
+ GET /login 200 in 55ms (compile: 14ms, proxy.ts: 11ms, render: 30ms)
+ GET /api/auth/providers 200 in 9ms (compile: 4ms, render: 4ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 1145µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 115ms (compile: 890µs, render: 114ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 96ms (compile: 6ms, proxy.ts: 10ms, render: 80ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 69ms (compile: 2ms, proxy.ts: 18ms, render: 48ms)
+ GET /api/auth/csrf 200 in 7ms (compile: 3ms, render: 4ms)
+ POST /api/auth/signout 200 in 6ms (compile: 1458µs, render: 4ms)
+ GET / 200 in 51ms (compile: 3ms, proxy.ts: 3ms, render: 45ms)
+ GET /login 200 in 14ms (compile: 1806µs, proxy.ts: 4ms, render: 8ms)
+ GET /api/auth/providers 200 in 7ms (compile: 3ms, render: 4ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 829µs, render: 2ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 85ms (compile: 899µs, render: 84ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 38ms (compile: 3ms, proxy.ts: 8ms, render: 26ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 37ms (compile: 1448µs, proxy.ts: 14ms, render: 21ms)
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /admin 200 in 101ms (compile: 3ms, proxy.ts: 11ms, render: 88ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+ GET /admin 200 in 92ms (compile: 10ms, proxy.ts: 31ms, render: 51ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`updatedAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?,?,?,?,?,?,?,?,?,?,?)
+ GET /admin/users 200 in 60ms (compile: 13ms, proxy.ts: 6ms, render: 41ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query BEGIN
+prisma:query SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query UPDATE `connectors`.`users` SET `connectorStatus` = ?, `referralCode` = ?, `updatedAt` = ? WHERE (`connectors`.`users`.`id` IN (?) AND (`connectors`.`users`.`id` = ? AND 1=1))
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` = ? LIMIT ? OFFSET ?
+prisma:query COMMIT
+ POST /api/admin/connector/approve 200 in 357ms (compile: 327ms, render: 29ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`updatedAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?,?,?,?,?,?,?,?,?,?,?)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+ GET /admin/users 200 in 56ms (compile: 4ms, proxy.ts: 7ms, render: 45ms)
+ GET /api/auth/csrf 200 in 9ms (compile: 4ms, render: 5ms)
+ POST /api/auth/signout 200 in 7ms (compile: 1256µs, render: 6ms)
+ GET /login 200 in 249ms (compile: 3ms, proxy.ts: 9ms, render: 237ms)
+ GET /api/auth/providers 200 in 5ms (compile: 3ms, render: 2ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 901µs, render: 2ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 93ms (compile: 1235µs, render: 92ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 38ms (compile: 2ms, proxy.ts: 8ms, render: 28ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 32ms (compile: 2ms, proxy.ts: 12ms, render: 18ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+ GET /dashboard 200 in 71ms (compile: 3ms, proxy.ts: 9ms, render: 60ms)
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 56ms (compile: 6ms, proxy.ts: 9ms, render: 41ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+ GET /dashboard/network 200 in 33ms (compile: 2ms, proxy.ts: 10ms, render: 21ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 28ms (compile: 3ms, proxy.ts: 7ms, render: 18ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /dashboard/profile 200 in 33ms (compile: 2ms, proxy.ts: 8ms, render: 23ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 30ms (compile: 1821µs, proxy.ts: 9ms, render: 19ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+ GET /dashboard/network 200 in 26ms (compile: 2ms, proxy.ts: 6ms, render: 18ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 32ms (compile: 2ms, proxy.ts: 8ms, render: 22ms)
+ GET /api/auth/csrf 200 in 7ms (compile: 4ms, render: 3ms)
+ POST /api/auth/signout 200 in 5ms (compile: 977µs, render: 4ms)
+ GET /login 200 in 50ms (compile: 3ms, proxy.ts: 2ms, render: 45ms)
+ GET /api/auth/providers 200 in 8ms (compile: 4ms, render: 3ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 858µs, render: 1867µs)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 85ms (compile: 909µs, render: 84ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 36ms (compile: 2ms, proxy.ts: 7ms, render: 28ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 32ms (compile: 1319µs, proxy.ts: 11ms, render: 20ms)
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /admin 200 in 64ms (compile: 3ms, proxy.ts: 8ms, render: 53ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+ GET /admin 200 in 52ms (compile: 2ms, proxy.ts: 17ms, render: 33ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`updatedAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?,?,?,?,?,?,?,?,?,?,?)
+ GET /admin/users 200 in 40ms (compile: 1894µs, proxy.ts: 7ms, render: 30ms)
+ GET /api/auth/csrf 200 in 15ms (compile: 7ms, render: 8ms)
+ POST /api/auth/signout 200 in 6ms (compile: 914µs, render: 5ms)
+ GET /login 200 in 96ms (compile: 8ms, proxy.ts: 6ms, render: 82ms)
+ GET /api/auth/providers 200 in 6ms (compile: 4ms, render: 3ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 854µs, render: 1721µs)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 98ms (compile: 736µs, render: 97ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 96ms (compile: 2ms, proxy.ts: 11ms, render: 82ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 94ms (compile: 4ms, proxy.ts: 28ms, render: 63ms)
+ GET /api/auth/csrf 200 in 6ms (compile: 3ms, render: 3ms)
+ POST /api/auth/signout 200 in 6ms (compile: 1013µs, render: 5ms)
+ GET / 200 in 62ms (compile: 4ms, proxy.ts: 2ms, render: 56ms)
+ GET /login 200 in 12ms (compile: 1948µs, proxy.ts: 1999µs, render: 8ms)
+ GET /api/auth/providers 200 in 6ms (compile: 3ms, render: 3ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 1058µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 88ms (compile: 1037µs, render: 87ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 105ms (compile: 3ms, proxy.ts: 8ms, render: 94ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 105ms (compile: 2ms, proxy.ts: 9ms, render: 94ms)
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE 1=1) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`role` = ?) AS `sub`
+prisma:query SELECT `connectors`.`webhook_events`.`id`, `connectors`.`webhook_events`.`source`, `connectors`.`webhook_events`.`payload`, `connectors`.`webhook_events`.`processed`, `connectors`.`webhook_events`.`error`, `connectors`.`webhook_events`.`createdAt` FROM `connectors`.`webhook_events` WHERE 1=1 ORDER BY `connectors`.`webhook_events`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /admin 200 in 92ms (compile: 3ms, proxy.ts: 16ms, render: 72ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+ GET /admin 200 in 65ms (compile: 6ms, proxy.ts: 25ms, render: 34ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`updatedAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?,?,?,?,?,?,?,?,?,?,?)
+ GET /admin/users 200 in 99ms (compile: 3ms, proxy.ts: 14ms, render: 82ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query BEGIN
+prisma:query SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query UPDATE `connectors`.`users` SET `connectorStatus` = ?, `referralCode` = ?, `updatedAt` = ? WHERE (`connectors`.`users`.`id` IN (?) AND (`connectors`.`users`.`id` = ? AND 1=1))
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` = ? LIMIT ? OFFSET ?
+prisma:query COMMIT
+ POST /api/admin/connector/approve 200 in 26ms (compile: 2ms, render: 24ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`updatedAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`connectorStatus` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?,?,?,?,?,?,?,?,?,?,?)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+AdminLayout Session Check: { email: 'connector@quebon.com', role: 'ADMIN', expected: 'ADMIN' }
+ GET /admin/users 200 in 54ms (compile: 2ms, proxy.ts: 9ms, render: 43ms)
+ GET /api/auth/csrf 200 in 7ms (compile: 4ms, render: 3ms)
+ POST /api/auth/signout 200 in 4ms (compile: 768µs, render: 4ms)
+ GET /login 200 in 40ms (compile: 3ms, proxy.ts: 2ms, render: 34ms)
+ GET /api/auth/providers 200 in 12ms (compile: 7ms, render: 6ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 988µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 90ms (compile: 1070µs, render: 88ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 38ms (compile: 3ms, proxy.ts: 9ms, render: 26ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 35ms (compile: 1540µs, proxy.ts: 12ms, render: 21ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 84ms (compile: 2ms, proxy.ts: 7ms, render: 74ms)
+ GET /dashboard 200 in 64ms (compile: 3ms, proxy.ts: 14ms, render: 47ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+ GET /dashboard/network 200 in 32ms (compile: 2ms, proxy.ts: 9ms, render: 20ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 31ms (compile: 1754µs, proxy.ts: 7ms, render: 22ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+ GET /dashboard/network 200 in 33ms (compile: 1680µs, proxy.ts: 8ms, render: 24ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 33ms (compile: 1227µs, proxy.ts: 8ms, render: 23ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+ GET /dashboard/network 200 in 29ms (compile: 2ms, proxy.ts: 8ms, render: 19ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 31ms (compile: 3ms, proxy.ts: 8ms, render: 20ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?)
+ GET /dashboard/profile 200 in 33ms (compile: 2ms, proxy.ts: 9ms, render: 22ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 38ms (compile: 3ms, proxy.ts: 8ms, render: 27ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+ GET /dashboard/network 200 in 31ms (compile: 3ms, proxy.ts: 9ms, render: 19ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 30ms (compile: 1867µs, proxy.ts: 9ms, render: 19ms)
+ GET /api/auth/csrf 200 in 7ms (compile: 4ms, render: 3ms)
+ POST /api/auth/signout 200 in 5ms (compile: 918µs, render: 4ms)
+ GET /login 200 in 41ms (compile: 4ms, proxy.ts: 1909µs, render: 35ms)
+ GET /api/auth/providers 200 in 15ms (compile: 8ms, render: 8ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 1101µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:4314:30)
+    at async AuthInternal (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5148:24)
+    at async Auth (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_@auth_core_ac546ff9._.js:5370:34)
+    at async AppRouteRouteModule.do (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:37789)
+    at async AppRouteRouteModule.handle (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45045)
+    at async responseGenerator (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16104:38)
+    at async AppRouteRouteModule.handleResponse (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:187851)
+    at async handleResponse (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16166:32)
+    at async handler (/Users/bonghancho/QBIT/connectors/.next/dev/server/chunks/baeda_next_f6ce9e0e._.js:16219:13)
+    at async DevServer.renderToResponseWithComponentsImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1413:9)
+    at async DevServer.renderPageComponent (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1465:24)
+    at async DevServer.renderToResponseImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1515:32)
+    at async DevServer.pipeImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:1021:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/next-server.js:394:17)
+    at async DevServer.handleRequestImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/base-server.js:912:17)
+    at async /Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:382:20
+    at async Span.traceAsyncFn (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/dev/next-dev-server.js:378:24)
+    at async invokeRender (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:240:21)
+    at async handleRequest (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:436:24)
+    at async requestHandlerImpl (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/router-server.js:484:13)
+    at async Server.requestListener (/Users/bonghancho/QBIT/connectors/node_modules/next/dist/server/lib/start-server.js:226:13)
+ POST /api/auth/callback/credentials? 200 in 9ms (compile: 1354µs, render: 8ms)
+ GET /api/auth/providers 200 in 7ms (compile: 4ms, render: 4ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 1174µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 148ms (compile: 874µs, render: 147ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 101ms (compile: 5ms, proxy.ts: 13ms, render: 83ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 59ms (compile: 2ms, proxy.ts: 16ms, render: 41ms)
+ GET /api/auth/csrf 200 in 10ms (compile: 5ms, render: 5ms)
+ POST /api/auth/signout 200 in 6ms (compile: 1182µs, render: 5ms)
+ GET / 200 in 77ms (compile: 5ms, proxy.ts: 3ms, render: 69ms)
+ GET /join-quebon 200 in 316ms (compile: 288ms, proxy.ts: 3ms, render: 25ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query BEGIN
+prisma:query INSERT INTO `connectors`.`users` (`id`,`email`,`password`,`name`,`role`,`connectorStatus`,`createdAt`,`updatedAt`) VALUES (?,?,?,?,?,?,?,?)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` = ? LIMIT ? OFFSET ?
+prisma:query COMMIT
+ POST /api/auth/join-quebon 200 in 249ms (compile: 144ms, render: 106ms)
+ GET /login 200 in 32ms (compile: 2ms, proxy.ts: 7ms, render: 23ms)
+ GET /login 200 in 18ms (compile: 1658µs, proxy.ts: 5ms, render: 12ms)
+ GET /api/auth/providers 200 in 9ms (compile: 4ms, render: 5ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 836µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 91ms (compile: 825µs, render: 90ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 66ms (compile: 3ms, proxy.ts: 8ms, render: 55ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 50ms (compile: 2ms, proxy.ts: 18ms, render: 30ms)
+ GET /api/auth/csrf 200 in 10ms (compile: 4ms, render: 5ms)
+ POST /api/auth/signout 200 in 5ms (compile: 1044µs, render: 4ms)
+ GET / 200 in 55ms (compile: 3ms, proxy.ts: 2ms, render: 49ms)
+ GET /login 200 in 18ms (compile: 3ms, proxy.ts: 6ms, render: 10ms)
+ GET /api/auth/providers 200 in 9ms (compile: 4ms, render: 5ms)
+ GET /api/auth/csrf 200 in 4ms (compile: 1144µs, render: 3ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 85ms (compile: 1406µs, render: 84ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 33ms (compile: 2ms, proxy.ts: 7ms, render: 24ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 36ms (compile: 3ms, proxy.ts: 10ms, render: 23ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 136ms (compile: 4ms, proxy.ts: 10ms, render: 122ms)
+ GET /dashboard 200 in 72ms (compile: 1828µs, proxy.ts: 19ms, render: 51ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+ GET /dashboard/network 200 in 30ms (compile: 2ms, proxy.ts: 6ms, render: 21ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 33ms (compile: 3ms, proxy.ts: 8ms, render: 22ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?)
+ GET /dashboard/profile 200 in 31ms (compile: 2ms, proxy.ts: 8ms, render: 21ms)
+ GET /api/auth/csrf 200 in 8ms (compile: 4ms, render: 4ms)
+ POST /api/auth/signout 200 in 5ms (compile: 1076µs, render: 3ms)
+ GET /login 200 in 41ms (compile: 4ms, proxy.ts: 2ms, render: 35ms)
+ GET /api/auth/providers 200 in 16ms (compile: 7ms, render: 8ms)
+ GET /api/auth/csrf 200 in 3ms (compile: 1209µs, render: 2ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials? 200 in 104ms (compile: 1221µs, render: 102ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 44ms (compile: 3ms, proxy.ts: 10ms, render: 31ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 37ms (compile: 2ms, proxy.ts: 13ms, render: 22ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus` FROM `connectors`.`users` WHERE (`connectors`.`users`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 90ms (compile: 2ms, proxy.ts: 10ms, render: 78ms)
+ GET /dashboard 200 in 63ms (compile: 4ms, proxy.ts: 15ms, render: 45ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`name`, `connectors`.`users`.`email`, `connectors`.`users`.`createdAt`, COALESCE(`aggr_selection_0_User`.`_aggr_count_downline`, 0) AS `_aggr_count_downline` FROM `connectors`.`users` LEFT JOIN (SELECT `connectors`.`users`.`referrerId`, COUNT(*) AS `_aggr_count_downline` FROM `connectors`.`users` WHERE 1=1 GROUP BY `connectors`.`users`.`referrerId`) AS `aggr_selection_0_User` ON (`connectors`.`users`.`id` = `aggr_selection_0_User`.`referrerId`) WHERE `connectors`.`users`.`referrerId` = ? ORDER BY `connectors`.`users`.`createdAt` DESC
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE (`connectors`.`commission_logs`.`level` = ? AND `connectors`.`commission_logs`.`userId` IN (?,?,?,?))
+ GET /dashboard/network 200 in 36ms (compile: 3ms, proxy.ts: 9ms, render: 23ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC
+ GET /dashboard/earnings 200 in 99ms (compile: 3ms, proxy.ts: 9ms, render: 88ms)
+prisma:query SELECT 1
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`email`, `connectors`.`users`.`password`, `connectors`.`users`.`name`, `connectors`.`users`.`role`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`referralCode`, `connectors`.`users`.`bankName`, `connectors`.`users`.`accountNumber`, `connectors`.`users`.`createdAt`, `connectors`.`users`.`updatedAt`, `connectors`.`users`.`referrerId` FROM `connectors`.`users` WHERE `connectors`.`users`.`id` IN (?)
+ GET /dashboard/profile 200 in 116ms (compile: 9ms, proxy.ts: 28ms, render: 79ms)
+prisma:query SELECT `connectors`.`users`.`id`, `connectors`.`users`.`connectorStatus`, `connectors`.`users`.`role` FROM `connectors`.`users` WHERE (`connectors`.`users`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT SUM(`amount`) AS `_sum$amount` FROM (SELECT `connectors`.`commission_logs`.`amount` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `connectors`.`users`.`id` FROM `connectors`.`users` WHERE `connectors`.`users`.`referrerId` = ?) AS `sub`
+prisma:query SELECT `connectors`.`commission_logs`.`id`, `connectors`.`commission_logs`.`amount`, `connectors`.`commission_logs`.`level`, `connectors`.`commission_logs`.`type`, `connectors`.`commission_logs`.`sourceOrderId`, `connectors`.`commission_logs`.`sourceOrderAmt`, `connectors`.`commission_logs`.`description`, `connectors`.`commission_logs`.`createdAt`, `connectors`.`commission_logs`.`userId` FROM `connectors`.`commission_logs` WHERE `connectors`.`commission_logs`.`userId` = ? ORDER BY `connectors`.`commission_logs`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 36ms (compile: 3ms, proxy.ts: 8ms, render: 26ms)
+ GET /api/auth/csrf 200 in 8ms (compile: 4ms, render: 4ms)
+ POST /api/auth/signout 200 in 5ms (compile: 1050µs, render: 4ms)
+ GET /login 200 in 43ms (compile: 2ms, proxy.ts: 2ms, render: 39ms)

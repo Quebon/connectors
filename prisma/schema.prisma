@@ -1,0 +1,155 @@
+// ============================================
+// Prisma Schema for Connectors System
+// ============================================
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================
+// Enums
+// ============================================
+
+// 사용자 역할
+enum Role {
+  USER // 일반 사용자
+  ADMIN // 관리자
+}
+
+// 커미션 유형
+enum CommissionType {
+  DIRECT // 직접 추천 커미션
+  OVERRIDE // 하위 레벨 오버라이드 커미션
+}
+
+// 지급 상태
+enum PayoutStatus {
+  PENDING // 지급 대기
+  APPROVED // 승인됨
+  PAID // 지급 완료
+  REJECTED // 거부됨
+}
+
+// 커넥터 승인 상태
+enum ConnectorStatus {
+  NONE // 미신청
+  PENDING // 승인 대기
+  APPROVED // 승인됨
+  REJECTED // 거부됨
+}
+
+// ============================================
+// Models
+// ============================================
+
+// 사용자 및 커넥터 정보
+model User {
+  id       String  @id @default(cuid())
+  email    String  @unique
+  password String
+  name     String?
+  role     Role    @default(USER)
+
+  // 커넥터 정보
+  connectorStatus ConnectorStatus @default(NONE)
+  referralCode    String?         @unique
+  bankName        String?
+  accountNumber   String?
+
+  // 타임스탬프
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // 추천인 계층 구조 (Self-relation)
+  referrerId String?
+  referrer   User?   @relation("UserToUser", fields: [referrerId], references: [id], onDelete: SetNull)
+  downline   User[]  @relation("UserToUser")
+
+  // 관계
+  commissionLogs CommissionLog[]
+  payouts        Payout[]
+
+  @@index([email])
+  @@index([referralCode])
+  @@index([referrerId])
+  @@index([connectorStatus])
+  @@map("users")
+}
+
+// 커미션 규칙 (레벨별 수수료율)
+model CommissionRule {
+  id    String @id @default(cuid())
+  level Int    @unique // 1: 직접 추천, 2: 2단계, 3: 3단계 등
+  rate  Float // 수수료율 (예: 10.0 = 10%)
+
+  // 타임스탬프
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([level])
+  @@map("commission_rules")
+}
+
+// 커미션 로그 (발생한 모든 커미션 기록)
+model CommissionLog {
+  id             String         @id @default(cuid())
+  amount         Float // 커미션 금액
+  level          Int // 추천 단계 (1, 2, 3 등)
+  type           CommissionType // 커미션 유형
+  sourceOrderId  String // Quebon 시스템의 주문 ID
+  sourceOrderAmt Float // 원본 주문 금액
+  description    String?        @db.Text
+
+  // 타임스탬프
+  createdAt DateTime @default(now())
+
+  // 관계
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([sourceOrderId])
+  @@index([createdAt])
+  @@map("commission_logs")
+}
+
+// 웹훅 이벤트 (외부 시스템으로부터 받은 이벤트)
+model WebhookEvent {
+  id        String  @id @default(cuid())
+  source    String // 이벤트 소스 (예: "quebon-store")
+  payload   Json // 이벤트 페이로드
+  processed Boolean @default(false) // 처리 여부
+  error     String? @db.Text // 에러 메시지 (있는 경우)
+
+  // 타임스탬프
+  createdAt DateTime @default(now())
+
+  @@index([processed])
+  @@index([source])
+  @@index([createdAt])
+  @@map("webhook_events")
+}
+
+// 지급 요청 및 내역
+model Payout {
+  id          String       @id @default(cuid())
+  amount      Float // 지급 금액
+  status      PayoutStatus @default(PENDING) // 지급 상태
+  requestedAt DateTime     @default(now()) // 요청 일시
+  processedAt DateTime? // 처리 일시
+  note        String?      @db.Text // 관리자 메모
+
+  // 관계
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([status])
+  @@index([requestedAt])
+  @@map("payouts")
+}
