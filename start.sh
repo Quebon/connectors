@@ -3,6 +3,28 @@
 echo "🚀 Quebon Connectors 시작 중..."
 echo ""
 
+# 0. Node.js 환경 설정 (리부트 후 대비)
+echo "⚙️  환경 설정 중..."
+export PATH="/opt/homebrew/bin:$PATH"
+echo "✅ Node.js 경로 설정 완료"
+
+# Docker MySQL 컨테이너 시작 (리부트 후 중지되어 있을 수 있음)
+echo "🐳 Docker MySQL 컨테이너 확인 중..."
+if ! docker ps | grep -q connectors-mysql; then
+    echo "   MySQL 컨테이너를 시작합니다..."
+    docker compose up -d
+    if [ $? -eq 0 ]; then
+        echo "✅ MySQL 컨테이너 시작 완료"
+        echo "   잠시 대기 중... (MySQL 초기화)"
+        sleep 5
+    else
+        echo "⚠️  Docker 시작 실패. 수동으로 확인이 필요할 수 있습니다."
+    fi
+else
+    echo "✅ MySQL 컨테이너 실행 중"
+fi
+echo ""
+
 # 1. 환경 변수 확인
 if [ ! -f .env ]; then
     echo "❌ .env 파일이 없습니다."
